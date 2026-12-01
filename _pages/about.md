@@ -17,6 +17,7 @@ If you are interested in academic cooperation on object counting, crowd analysis
 
 # 🔥 News
 
+- **2026**: One co-authored paper is accepted by **AAAI 2026**.
 - **2026**: One co-authored paper is accepted by **IEEE TCSVT**.
 - **2025.06**: I received my Ph.D. degree from **Wuhan University of Technology**.
 - **2025**: One co-authored paper is accepted by **IJCV**.
